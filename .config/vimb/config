@@ -1,5 +1,8 @@
 #set hint-keys=hjkl
 #set hint-keys-same-length=on
+
+set web-extension-dir=/usr/lib/webkitgtk-6.0/injected-bundle/
+
 set caret=true
 set input-autohide=true
 set download-path=~/downloads/

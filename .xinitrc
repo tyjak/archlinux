@@ -16,6 +16,7 @@ export WINIT_X11_SCALE_FACTOR=1.0
 export TTRSS_SERVER=alarmpi
 export NEWS=~/share/documents/feeds
 export HOME_ADDR="#get the value via a file"
+export OBSIDIAN_CLIPPINGS_DIR="$HOME/share/personal_notes/Clippings"
 #export http_proxy=192.168.0.20:8118
 #export http_proxy=127.0.0.1:8118
 #export no_proxy=127.0.0.1,localhost,.jemepropose.com,.twitter.com,.jobintree.com,.adsnovo.com,.admintree.com,.reddit.com
